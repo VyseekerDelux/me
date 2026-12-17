@@ -1,1 +1,1 @@
-https://rvy--arvy.straw.page/
+https://rvy--arvy.straw.page
